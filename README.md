@@ -1,7 +1,13 @@
 # EXCERO Verwaltung – Plattform
 
 Zentrale Webplattform der EXCERO GmbH auf dem Rootserver, parallel zu den
-bestehenden DRK-Anwendungen. Module:
+bestehenden DRK-Anwendungen.
+
+**Android-App:** Im Ordner [`android/`](android/) liegt die offline
+arbeitende Android-App für Lagerverwaltung und Baustellenmanagement mit
+ZIP-Export (Details in [`android/README.md`](android/README.md)).
+
+Module der Webplattform:
 
 - **KKH TV-Wartung:** Verwaltung dessen, was die Mitarbeiter mit der
   Handy-App im Kinderkrankenhaus dokumentieren – Dashboard/Auswertungen,

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Weißer Karton mit Haken – Lager & Baustellen -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,38 h44 a5,5 0 0 1 5,5 v26 a5,5 0 0 1 -5,5 h-44 a5,5 0 0 1 -5,-5 v-26 a5,5 0 0 1 5,-5 z" />
+    <path
+        android:strokeColor="#00695C"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M42,55 l7,7 l17,-15" />
+</vector>
