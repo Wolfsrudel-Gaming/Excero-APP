@@ -46,6 +46,20 @@ Die App lädt nur Dateien hoch, deren `path|size`-Kombination fehlt.
 Body: rohe Dateibytes (`Content-Type: application/octet-stream`).
 Antwort: `{ "ok": true }`. Pfade sind gegen `..`-Ausbruch abzusichern.
 
+
+## Voll-Synchronisation (ab App v1.8.1) – Replace-All, Handy → Server
+
+- `POST /api/sync/sperren`     Body `{ "sperren": [ { roomId, gesperrtAm, grund } ] }`
+- `POST /api/sync/material`    Body `{ "material": [ { name, bestand, bestandAktiv, aktiv, sortIndex } ] }`
+- `POST /api/sync/pruefpunkte` Body `{ "punkte": [ { titel, aktiv, sortIndex } ] }`
+- `POST /api/sync/aktivitaet`  Body `{ "eintraege": [ { roomId, zeitpunkt, aktion } ] }`
+
+Semantik: Server ersetzt den Tabelleninhalt komplett durch den App-Stand
+(Antwort `{ "ok": true }`). Unterschriften-PNGs kommen über den normalen
+Datei-Upload unter dem Pfadpräfix `_signaturen/`. Lesend fürs Web:
+GET /api/web/material, /api/web/sperren, /api/web/aktivitaet.
+Die App toleriert Server ohne diese Endpunkte (Hinweis in der Sync-Meldung).
+
 ## Fehlerformat
 Fehler immer `{ "error": "Beschreibung" }` mit passendem HTTP-Status;
 die App zeigt `error` dem Nutzer an. 401 = ungültiger API-Schlüssel.
